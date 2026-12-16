@@ -1,0 +1,2 @@
+# The-cuan
+Angka prediksi
